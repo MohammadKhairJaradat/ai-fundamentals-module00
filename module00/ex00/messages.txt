@@ -1,23 +1,23 @@
 MESSAGE 1
-- Tool used: Google Gemini
+- Tool used: Google Gemini (4 Neon)
 - Original prompt: write me an email for my boss
-- Result: The AI produced a generic, empty email template filled with placeholders like [Manager's Name] and [state the main purpose], requiring me to write all the actual content myself.
+- Result: The AI produced a generic, empty email draft filled with placeholders like [Boss's Name] and [topic or reason for the email], requiring me to write all the actual content myself.
 - Improved prompt: You are a project maneger in Lumio Company Ltd . the company decide to move its headquarters from "Light city" to "Magrathea" after 5 weeks and you decide to move with them , the goal : write a email to your maneger names marek , ask hem about details like and how the move will work , like : Date,time, is there something the employee have to prepare , and what the cost and cover the company puts in this move to know the funding . consider the following constrains : make the tone professional and kind and behave , and friendly . make sure the email ready to send , with clear subject line , and make sure the format for questions are Bullet Points
-- Result: The AI generated a ready-to-send, polite, and friendly email addressed to Marek about Lumio's relocation from Light City to Magrathea in 5 weeks, organizing all questions about the schedule, preparations, and covered expenses into clear bullet points.
-- What made the difference: Providing my exact role, the relocation context, specific questions, tone constraints, and desired bullet-point format turned a useless placeholder template into a complete, ready-to-send email.
+- Result: The AI generated a ready-to-send, polite, and friendly email with a clear subject line addressed to Marek about Lumio's relocation from Light City to Magrathea in 5 weeks, organizing all questions about the schedule, employee preparations, and relocation funding into bullet points.
+- What made the difference: Providing my exact role, the relocation context, specific questions, tone constraints, and desired subject line and bullet-point format turned a useless placeholder template into a complete, ready-to-send email.
 
 MESSAGE 2
-- Tool used: Google Gemini
+- Tool used: Google Gemini (4 Neon)
 - Original prompt: dinner idea
-- Result: The AI returned a generic list of five random dinner ideas (such as shrimp pasta and teriyaki salmon) with no serving sizes, no full recipes, and no consideration for kids or moving-day constraints.
+- Result: The AI returned four generic weeknight dinner ideas (sheet-pan salmon, stir-fry, Tuscan pasta, and beef tacos) with basic swaps, no full recipes, and no consideration for children's ages or moving-day constraints.
 - Improved prompt: I am a parent living with my partner and 2 kids aged 9 and 6 (4 people total) , right now we are very busy packing moving boxes because we are moving to a new place soon . the goal : suggest one good dinner idea that works for all of us and the kids will actually like it . consider the following constraints : it must be fast to make (20 minutes max) , use simple ingredients , and minimal cleanup like one pan or one pot meal because the kitchen is a mess . make sure the answer has the meal name , prep time , ingredients as bullet points , and short numbered steps to cook it .
-- Result: The AI gave a single kid-friendly recipe for 4 people (One-Pot Cheesy Taco Pasta) ready in 20 minutes using simple ingredients and one pot, formatted with prep time, bulleted ingredients, and 4 short numbered cooking steps.
-- What made the difference: Adding the family size, children's ages, busy moving context, 20-minute and one-pot constraints, and exact output format turned vague suggestions into one practical, immediately usable dinner recipe.
+- Result: The AI suggested one kid-friendly recipe for 4 people (One-Pan Cheesy Tortellini Skillet) ready in 15 minutes with zero chopping and only one pan to wash, along with moving-day shortcuts, ingredients, and numbered cooking steps.
+- What made the difference: Specifying the household size, children's ages, busy moving context, 20-minute and one-pan constraints, and exact output format turned vague dinner suggestions into one practical, immediately usable family meal.
 
 MESSAGE 3
-- Tool used: Google Gemini
+- Tool used: Google Gemini (4 Neon)
 - Original prompt: explain pensions
-- Result: The AI gave a long, technical financial overview packed with jargon like Defined Benefit, Defined Contribution, vesting, and tax-deferred accounts, which is completely unsuitable for a 9-year-old child.
+- Result: The AI gave a long, technical financial overview explaining State, Defined Benefit, and Defined Contribution pensions with jargon like vesting, annuity, drawdown, and tax-deferred growth, which is completely unsuitable for a 9-year-old child.
 - Improved prompt: I am a parent talking to my 9 year old kid , they just asked me why their grandmother doesn't work any more and how she still has money . the goal : explain what a pension is in a very simple way that a 9 year old can easily understand . consider the following constraints : no hard financial words , friendly and warm tone , use a simple everyday example like a piggy bank , and keep it short (about one short paragraph) . make sure the format is a direct explanation I can just say to my child .
-- Result: The AI produced a warm, short, jargon-free paragraph using a giant piggy bank analogy to explain to a 9-year-old how Grandma saved money while working and now receives a monthly allowance to rest.
-- What made the difference: Specifying the audience (a 9-year-old asking about Grandma), forbidding jargon, requesting a piggy bank analogy, and setting a short spoken format turned a complex financial lecture into a clear kid-friendly answer.
+- Result: The AI produced a warm, short, jargon-free spoken paragraph using a giant piggy bank analogy to explain to a 9-year-old how Grandma saved money while working and now receives a monthly allowance to rest and enjoy herself.
+- What made the difference: Defining the audience (a 9-year-old asking about Grandma), forbidding financial jargon, requesting a piggy bank analogy, and asking for a short spoken paragraph turned a complex financial lecture into a clear kid-friendly answer.
