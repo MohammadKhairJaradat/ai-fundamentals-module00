@@ -1,0 +1,25 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1 of the lease sets a tenant notice period of three (3) months. Notice must be sent by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes (reduced from 3 months to 1 month)
+- Reason(s):
+  1. The flat is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the Housing Code appendix.
+  2. You are being relocated by your employer (Lumio moving from Light City to Magrathea).
+  (Important: You must explicitly state the reason and attach supporting proof when sending the notice letter; otherwise, the 3-month notice period applies.)
+- Article(s) of the Housing Code: Article L-210 (mandatory scope overriding less favorable lease clauses), Article L-212, Article L-213 (1° and 2°), and the Appendix (High-demand rental areas).
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in 2 to 3 days (standard recorded delivery mail)
+- Earliest possible departure: in 32 to 34 days (2 to 3 days delivery + 1 month notice period)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Five weeks is 35 days. Under Article L-214, the 1-month reduced notice period begins on the day the landlord receives the letter. Allowing 2 to 3 days for standard recorded mail delivery plus 1 month (30 to 31 days) brings the end of the notice period to 32 to 34 days—fitting just within your 35-day timeline. Because the margin is tight (1 to 3 days), any postal delay beyond 4 days would push the end of the notice period past 5 weeks; if that happens, you can still move out on schedule, and under Article L-215 you would only owe rent and charges for the remaining days of the notice period unless a new tenant moves in sooner with the landlord's agreement.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 — Method of payment | Requires the tenant to pay rent exclusively by direct debit from their bank account. | Article L-220 a) |
+| Article 4.2 — Late payment | Imposes an automatic penalty of 10% of the rent per week of delay for any late payment. | Article L-220 b) |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, the landlord's partner. | Article L-220 d) |
+| Article 7.5 — Pets | Strictly forbids keeping any pet whatsoever in the home (a blanket ban instead of restricting only dangerous species). | Article L-220 c) |
