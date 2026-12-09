@@ -17,42 +17,42 @@ DINNERS FOR THE NEXT 5 DAYS
 
 SHOPPING LIST
 Aisle: Meat & Poultry
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Fresh boneless chicken breasts (2 kg) | 9.50 |
+| Fresh boneless chicken breasts (2 kg) | 13.00 |
 
 Aisle: Produce
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Potatoes (2 kg) | 1.50 |
-| Yellow onions (1 kg) & garlic (1 bulb) | 1.25 |
+| Potatoes (2 kg) | 2.20 |
+| Yellow onions (1 kg) & garlic (1 bulb) | 1.80 |
 
 Aisle: Pasta, Rice & Grains
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Penne or fusilli pasta (2 packs, 500 g each) | 2.00 |
-| White rice (1 kg) | 1.75 |
+| Penne or fusilli pasta (2 packs, 500 g each) | 2.60 |
+| White rice (1 kg) | 2.30 |
 
 Aisle: Bakery
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Large flour tortillas (1 pack, 8-10 count) | 2.25 |
+| Large flour tortillas (1 pack, 8-10 count) | 2.90 |
 
 Aisle: Dairy & Cheese
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Shredded mozzarella/cheddar cheese (400 g) | 3.50 |
-| Unsalted butter (200 g) | 2.25 |
+| Shredded mozzarella/cheddar cheese (400 g) | 4.50 |
+| Unsalted butter (200 g) | 2.80 |
 
 Aisle: Canned & Pantry
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Smooth tomato passata / marinara sauce (500 g) | 1.50 |
-| Mild soy sauce (150 ml bottle) | 1.75 |
+| Smooth tomato passata / marinara sauce (500 g) | 2.00 |
+| Mild soy sauce (150 ml bottle) | 2.30 |
 
 Aisle: Frozen
-| Item | Estimated price (JOD) |
+| Item | Estimated price (EUR) |
 |--------------------------------------------------|-----------------------|
-| Frozen green peas (400 g) | 1.25 |
+| Frozen green peas (400 g) | 1.60 |
 
-Total: 28.50 JOD
+Total: 38.00 EUR
